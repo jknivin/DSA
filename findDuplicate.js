@@ -61,18 +61,20 @@
 
 // By Marking the indexes TC - O(N) SC - O(1)
 
-var findDuplicate = function(arr){
+// var findDuplicate = function(arr){
 
-    for(let val of arr){
-        val = Math.abs(val);
-        if(arr[val] < 0){
-            return val;
-        }
+//     for(let val of arr){
+//         val = Math.abs(val);
+//         if(arr[val] < 0){
+//             return val;
+//         }
 
-        arr[val] *= -1;
-    }
+//         arr[val] *= -1;
+//     }
 
-}
+// }
 
-let numbers = [4,1,4,3,2]
-console.log(findDuplicate(numbers))
+// let numbers = [4,1,4,3,2]
+// console.log(findDuplicate(numbers))
+
+
